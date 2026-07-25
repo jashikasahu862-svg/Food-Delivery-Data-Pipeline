@@ -1,0 +1,13 @@
+customer_id,customer_name,city,phone,email
+101,Rahul Sharma,Jaipur,9876543210,rahul@gmail.com
+102,Priya Verma,Delhi,9876501234,priya@gmail.com
+103,Amit Singh,jaipur,9123456789,amit@gmail.com
+104,Neha Gupta, Mumbai ,9988776655,neha@gmail.com
+105,Rohan Mehta,Delhi,,rohan@gmail.com
+106,Anjali Sharma,JAIPUR,9876512345,anjali@gmail.com
+107,Karan Patel,Ahmedabad,987654321,karan@gmail.com
+108,Pooja Jain,Delhi,9876501234,
+109,Rahul Sharma,Jaipur,9876543210,rahul@gmail.com
+110,Vikas Kumar, Pune,9999999999,vikas@gmail.com
+111,Meena Roy,,8888888888,meena@gmail.com
+112,Aman Khan,Mumbai,7777777777,aman@gmail
